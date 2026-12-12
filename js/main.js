@@ -346,6 +346,9 @@ class XclusiveTech {
                                     <div class="xt-select-group">
                                         <select id="xt-exit-service" name="service" class="xt-select">
                                             <option value="" selected>What package do you need?</option>
+                                            <option value="Business launch package (KES 38,000)">Business launch package (KES 38,000)</option>
+                                            <option value="Logo design and brand guidelines (KES 10,000)">Logo design &amp; brand guidelines (KES 10,000)</option>
+                                            <option value="Company profile design (KES 8,000)">Company profile design (KES 8,000)</option>
                                             <option value="Express Sales Landing Page (KES 15K)">Express Sales Landing Page (KES 15K)</option>
                                             <option value="Starter Business Website (KES 25K–45.5K)">Starter Business Website (KES 25K–45.5K)</option>
                                             <option value="Business Growth Web App (KES 49K–62K)">Business Growth Web App (KES 49K–62K)</option>

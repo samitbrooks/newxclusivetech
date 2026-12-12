@@ -190,6 +190,10 @@
                                 <a href="/solutions" class="nav-dropdown-item">Solutions by Business Type</a>
                                 <a href="/solutions#industries" class="nav-dropdown-item">Industries We Serve</a>
                                 <a href="/printing" class="nav-dropdown-item">Printing &amp; Publications</a>
+                                <a href="/build-your-brand" class="nav-dropdown-item">Build Your Brand</a>
+                        <a href="/logo-design" class="nav-dropdown-item">Logo Design</a>
+                                <a href="/company-profile-design" class="nav-dropdown-item">Company Profile Design</a>
+                                <a href="/graphic-design-portfolio" class="nav-dropdown-item">Graphic Design Portfolio</a>
                                 <a href="/solutions#saas" class="nav-dropdown-item">SaaS &amp; Custom Platforms</a>
                             </div>
                         </div>
@@ -233,6 +237,10 @@
                         <a href="/solutions" class="nav-mobile-sublink">Solutions by Business Type</a>
                         <a href="/solutions#industries" class="nav-mobile-sublink">Industries We Serve</a>
                         <a href="/printing" class="nav-mobile-sublink">Printing &amp; Publications</a>
+                        <a href="/build-your-brand" class="nav-mobile-sublink">Build Your Brand</a>
+                        <a href="/logo-design" class="nav-mobile-sublink">Logo Design</a>
+                        <a href="/company-profile-design" class="nav-mobile-sublink">Company Profile Design</a>
+                        <a href="/graphic-design-portfolio" class="nav-mobile-sublink">Graphic Design Portfolio</a>
                         <a href="/solutions#saas" class="nav-mobile-sublink">SaaS &amp; Custom Platforms</a>
                     </div>
                 </details>
@@ -303,7 +311,7 @@
                 <div class="animate-fade-in-up bg-white p-8 sm:p-10 rounded-3xl border border-slate-200 shadow-sm">
                     <h2 class="text-3xl font-bold mb-2 text-gray-900">Send us a message</h2>
                     <p class="text-gray-600 mb-8 text-sm">Fill in your details below and our team will get back to you within 15–30 minutes.</p>
-                    <form action="/api/leads" method="POST" class="space-y-5" id="contact-form"><input type="hidden" name="form_id" value="contact-form">
+                    <form action="/api/leads" method="POST" class="space-y-5" id="contact-form" style="scroll-margin-top:110px"><input type="hidden" name="form_id" value="contact-form">
 
 
 
@@ -324,19 +332,23 @@
                             </div>
                         </div>
                         <div>
-                            <label for="service" class="block text-sm font-semibold mb-2 text-gray-800">What do you need built?</label>
+                            <label for="service" class="block text-sm font-semibold mb-2 text-gray-800">Which service do you need?</label>
                             <select id="service" name="service" class="w-full px-4 py-3.5 rounded-xl bg-slate-50 border border-slate-300 focus:bg-white focus:border-blue-500 focus:ring-2 focus:ring-blue-100 focus:outline-none transition-all text-gray-900">
                                 <option value="express-landing">Express Landing Page (KES 10,000)</option><option value="starter-website">Business Starter — up to 5 pages (KES 20,000)</option>
                                 <option value="growth-website">Business Growth (KES 35,000)</option>
                                 <option value="ecommerce-store">Online Store — standard M-Pesa gateway (KES 50,000)</option>
                                 <option value="custom-app">Custom Web Application / Portal</option>
                                 <option value="seo-ranking">SEO &amp; Google Page 1 Ranking</option>
+                                <option value="logo-design">Logo design &amp; brand guidelines (KES 10,000)</option>
+                                <option value="company-profile-design">Company profile design (KES 8,000)</option>
+                                <option value="business-launch">Business launch package (KES 38,000)</option>
                                 <option value="other">Other / Need Advice</option>
                             </select>
                         </div>
                         <div>
                             <label for="message" class="block text-sm font-semibold mb-2 text-gray-800">Brief project notes (optional)</label>
                             <textarea id="message" name="message" rows="3" placeholder="Tell us briefly about your business, deadline, or reference websites you like..." class="w-full px-4 py-3.5 rounded-xl bg-slate-50 border border-slate-300 focus:bg-white focus:border-blue-500 focus:ring-2 focus:ring-blue-100 focus:outline-none transition-all text-gray-900 placeholder-gray-400 resize-none"></textarea>
+                            <script src="/js/design-work.js?v=3"></script>
                         </div>
                         <button type="submit" class="w-full px-6 py-4 rounded-xl bg-blue-600 text-white hover:bg-blue-700 shadow-md hover:shadow-lg transition-all duration-300 font-bold text-base cursor-pointer">Submit Project Request &rarr;</button>
                         <p class="text-xs text-center text-gray-500 mt-2 flex flex-wrap items-center justify-center gap-4">
@@ -546,6 +558,7 @@
                         <li><a href="/solutions" class="footer-nav-link">Solutions</a></li>
                         <li><a href="/pricing" class="footer-nav-link">Milestone Pricing</a></li>
                         <li><a href="/portfolio" class="footer-nav-link">Client Portfolio</a></li>
+                        <li><a href="/graphic-design-portfolio" class="footer-nav-link">Graphic Design Portfolio</a></li>
                         <li><a href="/blog/" class="footer-nav-link">Technical Blog</a></li>
                         <li><a href="/contact" class="footer-nav-link">Contact Intake</a></li>
                     </ul>

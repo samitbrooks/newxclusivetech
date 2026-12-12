@@ -1,0 +1,162 @@
+.xt-design {
+  --violet:#5130da;
+  --ink:#19172c;
+  --paper:#f6f5fb;
+  font-family:Ubuntu,Arial,sans-serif;
+  color:var(--ink);
+  background:white;
+}
+.xt-design [hidden] {display:none!important}
+.xt-design :is(a,button,summary):focus-visible {outline:3px solid #0f9983;outline-offset:4px}
+.xt-design button,.xt-design summary {cursor:pointer}
+.xt-design a {color:var(--violet);font-weight:500}
+.xt-design a:hover {text-decoration:underline;text-underline-offset:4px}
+.xt-design :is(h1,h2,h3,p){margin:0;color:inherit}
+.xt-design h1,.xt-design h2,.xt-design h3 {line-height:1.08;letter-spacing:-.035em;text-wrap:balance}
+.xt-design h1 {font-size:clamp(2.6rem,5vw,4.8rem);font-weight:700}
+.xt-design h2 {font-size:clamp(2rem,3.5vw,3.3rem);font-weight:700}
+.xt-design h3 {font-size:1.4rem;font-weight:700}
+.xt-design p {font-size:1.08rem;line-height:1.6;max-width:59ch}
+.xt-design .dw-kicker {color:var(--violet);font-weight:700;font-size:.8rem;letter-spacing:.13em;text-transform:uppercase}
+.dw-wrap {width:min(1160px,90%);margin:auto;padding-block:clamp(44px,6vw,84px)}
+.dw-pair,.dw-cards,.dw-profiles {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.dw-pair {align-items:center;gap:6%}
+.xt-design .dw-hero {background:radial-gradient(ellipse at 96% 50%,#3a2967,transparent 58%),#151423;color:#fff}
+.dw-hero .dw-kicker {color:#68ecd1}
+.dw-stack {display:grid;gap:20px;justify-items:start}
+.dw-hero p:not(.dw-kicker) {color:#deddee}
+.dw-hero strong {font-size:1.6rem;color:#6ff3d3}
+.dw-buttons {display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.xt-design .dw-btn,.dw-filters button {display:inline-flex;justify-content:center;align-items:center;min-height:46px;padding:12px 22px;border-radius:32px;font-size:.98rem;font-weight:700;line-height:1.35;background:var(--violet);color:white}
+.dw-hero .dw-btn {background:#63edd0;color:#13131a}
+.dw-hero .dw-buttons a:not(.dw-btn) {color:white}
+.dw-art {display:flex;align-items:center;justify-content:center;isolation:isolate;padding:5%}
+.dw-art img {width:44%;border-radius:4px;box-shadow:0 20px 40px #11112445;transform:rotate(-8deg) translateY(4%);margin-right:-9%}
+.dw-art img:nth-child(2) {z-index:1;transform:translateY(-4%);margin-right:0}
+.dw-art img:nth-child(3) {transform:rotate(9deg) translateY(4%);margin-left:-9%;margin-right:0}
+.dw-marks,.dw-logos {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.dw-marks {grid-template-columns:1fr 1fr;transform:rotate(-3deg);padding:3%;gap:9px}
+.xt-design .dw-marks img,.dw-logos img {width:100%;aspect-ratio:1.75;object-fit:contain;background:white;padding:12%;border-radius:14px}
+.dw-logos img {aspect-ratio:1.87}
+.dw-cards {margin-top:32px}
+.dw-card,.dw-project {background:var(--paper);border-radius:22px;overflow:hidden}
+.dw-card .dw-stack {padding:clamp(20px,3vw,36px);gap:14px}
+.dw-card .dw-art,.dw-card .dw-marks {width:80%;margin:0 auto;padding:7% 5%}
+.dw-card .dw-marks {width:85%;padding:6% 5%}
+.dw-card .dw-poster {background:#242038;overflow:hidden}
+.dw-card:nth-child(2) .dw-poster {background:linear-gradient(145deg,#e5ddff,#bbacf8)}
+.dw-card strong {font-size:1.35rem;color:var(--violet)}
+.dw-steps {display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:40px}
+.dw-steps article {border-top:2px solid #ded7fc;padding-top:20px}
+.dw-steps p,.dw-card p {color:#504e60}
+.dw-steps h3 {margin-bottom:12px}
+.dw-gallery {background:var(--paper);scroll-margin-top:82px}
+.dw-filters {display:flex;gap:8px;flex-wrap:wrap;margin-bottom:32px}
+.dw-filters button {background:white;color:var(--ink);border:1px solid #d4cfe5}
+.dw-filters [aria-pressed=true] {background:var(--ink);color:white}
+.dw-group+.dw-group {margin-top:64px}
+.dw-group header {display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:24px}
+.dw-project {background:white;text-align:left;padding:8px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid #e7e4ef;transition:box-shadow .2s}
+.dw-project:hover {box-shadow:0 10px 26px #2721441a}
+.dw-project .dw-name {display:flex;width:100%;gap:8px;justify-content:space-between;align-items:center;padding:14px 12px;font-weight:500;font-size:1rem}
+.dw-project .dw-name::after {content:'+';font-size:1.4rem;color:var(--violet)}
+.dw-project .dw-spread {display:flex;gap:2%;background:#e6e3f1;padding:6%;border-radius:15px}
+.dw-spread img {width:32%;box-shadow:0 4px 8px #21184e20}
+.dw-group footer {margin-top:22px}
+.dw-group footer p {font-size:.95rem;margin-bottom:12px}
+.dw-faq details {padding:20px 0;border-bottom:1px solid #ddd9ee}
+.dw-faq summary {font-weight:500;font-size:1.18rem}
+.dw-faq details p {margin-top:14px}
+.dw-lightbox {margin:auto;width:min(94vw,960px);border-radius:20px;padding:18px;background:white;color:var(--ink);max-height:95dvh}
+.dw-lightbox::backdrop {background:#100e22dc}
+.dw-lightbox header,.dw-lightbox footer {display:flex;align-items:center;justify-content:space-between;gap:12px}
+.dw-lightbox img {display:block;margin:12px auto;max-height:68dvh;max-width:100%;object-fit:contain}
+.dw-lightbox button {background:var(--paper);border-radius:24px;padding:10px 16px}
+.dw-lightbox header strong {font-size:1.2rem}
+.dw-lightbox footer {justify-content:center}
+.dw-lightbox footer span {min-width:4em;text-align:center}
+.xt-design .dw-inverse {background:#14162d}
+body:has(.dw-lightbox[open]) {overflow:hidden}
+@media(max-width:760px){
+ .dw-pair,.dw-cards,.dw-profiles,.dw-steps {grid-template-columns:1fr;gap:24px}
+ .dw-logos {grid-template-columns:1fr 1fr;gap:8px}
+ .dw-hero .dw-art,.dw-hero .dw-marks {width:90%;margin:auto}
+ .dw-logos img {padding:8%;aspect-ratio:1.4}
+ .dw-project .dw-name {font-size:.9rem;padding:8px 4px}
+ .dw-filters button {padding:9px 13px;font-size:.86rem}
+ .dw-lightbox {padding:12px}
+ .dw-lightbox footer button {padding-inline:12px}
+}
+#design-packages {scroll-margin-top:84px}
+.dw-lightbox .dw-inverse {padding:24px}
+.dw-wrap>.dw-kicker+h2 {margin-top:12px}
+.dw-guide {scroll-margin-top:88px;border-bottom:1px solid #ddd9ee}
+.dw-guide .dw-faq {align-self:start;border-top:1px solid #ddd9ee}
+.dw-guide .dw-faq summary {display:flex;justify-content:space-between;gap:18px;align-items:center;list-style:none}
+.dw-guide summary::-webkit-details-marker {display:none}
+.dw-guide summary::after {content:'+';color:var(--violet);font-size:1.45rem}
+.dw-guide details[open] summary::after {content:'−'}
+.dw-guide .dw-faq p {font-size:1rem;color:#504e60}
+.dw-guide .dw-stack {align-self:start}
+.dw-example-link {display:block;text-align:center;padding:14px 2px 4px;font-size:.96rem}
+.dw-lightbox img {max-height:calc(90dvh - 190px)}
+
+/* Brand planning and consultation */
+.brand-quiz,.brand-invite,.brand-scope,.brand-sample {border-radius:22px;padding:clamp(20px,3vw,36px)}
+.brand-quiz {background:white;color:#19172c;box-shadow:0 18px 48px #0b091c36}
+.brand-quiz h2 {font-size:clamp(1.55rem,2.4vw,2rem)}
+.xt-design .brand-quiz p,.xt-design .brand-scope p {font-size:1rem;color:#534d66;margin:12px 0}
+.brand-quiz label {display:flex;align-items:center;gap:12px;padding-block:13px;border-top:1px solid #e5e1ee;cursor:pointer}
+.brand-quiz input {width:20px;height:20px;accent-color:var(--violet);flex-shrink:0}
+.brand-quiz .dw-btn {width:100%;margin-top:14px;background:var(--violet);color:white}
+.brand-result {margin-top:20px;scroll-margin-top:100px}
+.brand-result a {display:block;padding-block:6px}
+.brand-stages,.brand-compare,.brand-swatch {display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}
+.brand-stages a {padding:22px;background:var(--paper);border-radius:16px}
+.brand-stages h3 {margin:18px 0 10px}
+.brand-stages p {font-size:1rem;color:var(--ink);font-weight:400}
+.brand-launch,.brand-invite {background:#20193d;color:white}
+.brand-launch,.brand-example {scroll-margin-top:90px}
+.brand-launch .dw-kicker {color:#6ff3d3}
+.brand-launch .dw-btn {background:#6ff3d3;color:#111126}
+.brand-launch a:not(.dw-btn),.brand-invite a {color:#88f8dc}
+.brand-scope {background:white}
+.xt-design .brand-scope a {display:flex;gap:14px;justify-content:space-between;padding:12px 0;color:var(--violet);border-bottom:1px solid #ded7fc}
+.brand-scope strong {white-space:nowrap}
+.brand-invite {margin-top:26px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand-invite strong {font-size:1.3rem}
+.brand-invite a {flex-shrink:0}
+.brand-compare {grid-template-columns:repeat(2,1fr)}
+.brand-compare figure,.brand-reviews figure {margin:0}
+.brand-compare figure>div {border-radius:18px;display:flex;align-items:center;justify-content:center;flex-direction:column;min-height:260px}
+.brand-before {background:#eeeeef;text-align:center;font:700 1.25rem Arial;color:#444}
+.brand-before small {font-weight:400}
+.brand-after {background:#123d34;color:#fff3dc}
+.brand-after b {font:700 56px/1.1 Georgia}
+.brand-after small {font:700 10px Arial;margin-top:10px;letter-spacing:.25em}
+.brand-compare figcaption {padding:12px 0;font-size:.94rem}
+.brand-example h2,.brand-path h2,.brand-reviews h2 {margin:10px 0 18px}
+.brand-sample {background:var(--paper);margin:16px 0}
+.brand-sample summary {font-weight:700;cursor:pointer;color:var(--violet);font-size:1.2rem}
+.brand-swatch {grid-template-columns:repeat(3,1fr);gap:0}
+.brand-swatch span {padding:24px 16px;background:#123d34;color:#fff3dc}
+.brand-swatch span:nth-child(2) {background:#f3a968;color:#123d34}
+.brand-swatch span:last-child {background:#fff3dc;color:#123d34}
+.brand-reviews .dw-pair {align-items:stretch;margin:28px 0}
+.brand-reviews figure {padding:26px;background:var(--paper);border-radius:18px}
+.brand-reviews blockquote {font-size:1.15rem;line-height:1.6;margin:0 0 18px}
+.brand-reviews figcaption {font-size:.94rem;color:#534d66}
+.dw-lightbox .dw-example-link {padding:8px}
+.dw-lightbox img {max-height:max(110px,calc(90dvh - 220px))}
+@media(max-width:950px){
+ .brand-stages {grid-template-columns:1fr 1fr}
+ .brand-invite {align-items:flex-start;flex-direction:column}
+}
+@media(max-width:620px){
+ .brand-compare,.brand-stages,.brand-swatch {grid-template-columns:1fr}
+ .brand-swatch span {padding:14px}
+ .brand-scope a {flex-wrap:wrap}
+}
+@media(max-width:760px){
+ body:has(.brand-quiz) .whatsapp-float-btn {display:none}
+}

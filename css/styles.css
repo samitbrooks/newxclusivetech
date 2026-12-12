@@ -7680,3 +7680,7 @@ svg.h-6, .h-6 { height: 24px !important; }
 a.contact-inline-link { display:inline !important; margin:0 !important; padding:0 !important; color:inherit !important; font-size:inherit; font-weight:inherit; text-decoration:underline; text-underline-offset:.15em; }
 a.contact-inline-link:hover { text-decoration-thickness:2px; }
 a.contact-inline-link:focus-visible { outline:2px solid currentColor; outline-offset:3px; border-radius:2px; }
+
+/* Keep expanded service links reachable on short screens. */
+.nav-mobile-menu { max-height: calc(100dvh - 80px); overflow-y: auto; }
+.nav-dropdown-inner { max-height: calc(100dvh - 100px); overflow-y: auto; }
